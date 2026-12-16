@@ -84,4 +84,4 @@ Le programme effectue la compression, le chiffrement, le déchiffrement et la d�
 
 **Hamdaoui Abdelbari**
 
-ENSA Berrechid — Cycle Ingénieur
+ENSA Oujda — Cycle Ingénieur en Cyber-Security
