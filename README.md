@@ -23,7 +23,7 @@ Projet Python de compression et de sécurisation de données.
 
 ```bash
 git clone URL_DU_DEPOT
-cd Code-Correcteur
+cd Code Correcteur d'Erreurs
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
