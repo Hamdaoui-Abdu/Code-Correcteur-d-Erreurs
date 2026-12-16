@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Résultats générés
+results/*
+!results/.gitkeep
+
+# Clés cryptographiques
+cle_aes.bin
